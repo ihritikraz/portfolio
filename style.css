@@ -694,6 +694,17 @@ img {
         margin-right: auto;
     }
 
+    /* Button Fix: Center alignment and consistent min-width */
+    .hero-cta {
+        justify-content: center;
+        gap: var(--spacing-md);
+    }
+
+    .btn {
+        min-width: 160px;
+        text-align: center;
+    }
+
     .about-content {
         grid-template-columns: 1fr;
     }
