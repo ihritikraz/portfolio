@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0f172a"/>
+  <circle cx="24" cy="30" r="11" fill="none" stroke="#818cf8" stroke-width="3" opacity="0.55"/>
+  <circle cx="40" cy="28" r="13" fill="none" stroke="#38bdf8" stroke-width="3"/>
+  <rect x="30" y="22" width="20" height="13" rx="6.5" fill="#38bdf8" opacity="0.35"/>
+  <text x="32" y="47" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#38bdf8">H</text>
+</svg>
